@@ -4,7 +4,6 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>LexiTech — Social Platforms Hub</title>
-  <meta name="description" content="Official social platforms hub for LexiTech: LeX Social, LeX Messenger, and Down4." />
   <link rel="stylesheet" href="style.css?v=3" />
 </head>
 <body>
@@ -26,20 +25,72 @@
       <img src="assets/lexitech-logo.png" alt="LexiTech Logo" class="hero-logo" />
     </div>
     <h1>Social Platforms Hub</h1>
-    <p class="hero-sub">
-      Real-time social networking, private messaging, and spontaneous local meetups—all in one ecosystem.
-    </p>
+    <p class="hero-sub">Real-time social networking, private messaging, and spontaneous local meetups—all in one ecosystem.</p>
     <div class="filter-bar" id="filter-bar">
       <button class="filter-btn active" data-filter="all">All Apps</button>
       <button class="filter-btn" data-filter="lex">LeX Ecosystem</button>
       <button class="filter-btn" data-filter="meetup">Meetups</button>
     </div>
   </header>
-
   <main class="hub-main">
-    <section class="showcase-grid" id="platform-grid"></section>
-  </main>
+    <section class="showcase-grid" id="platform-grid">
 
+      <article class="app-card lex-theme" data-category="lex">
+        <div class="card-top">
+          <div class="app-logo"><img src="assets/lex-social-logo.png" alt="LeX Social" /></div>
+          <span class="status-badge">Live</span>
+        </div>
+        <h2>LeX Social</h2>
+        <p>Connect with friends, share updates, customize your profile, and explore your community.</p>
+        <div class="feature-chips">
+          <span class="chip">Social Feed</span>
+          <span class="chip">Profiles</span>
+          <span class="chip">Real-Time</span>
+        </div>
+        <div class="card-actions">
+          <a class="btn-primary" href="https://lexsocial.space" target="_blank" rel="noopener noreferrer">Open LeX Social</a>
+          <button class="btn-secondary" data-app-id="lex-social">Details</button>
+        </div>
+      </article>
+
+      <article class="app-card lex-theme" data-category="lex">
+        <div class="card-top">
+          <div class="app-logo"><img src="assets/lex-messenger-logo.png" alt="LeX Messenger" /></div>
+          <span class="status-badge">Live</span>
+        </div>
+        <h2>LeX Messenger</h2>
+        <p>Fast, private direct messaging built exclusively for the LeX Social ecosystem.</p>
+        <div class="feature-chips">
+          <span class="chip">Instant DMs</span>
+          <span class="chip">LeX Sync</span>
+          <span class="chip">Private</span>
+        </div>
+        <div class="card-actions">
+          <a class="btn-primary" href="https://lexsocial.space" target="_blank" rel="noopener noreferrer">Launch Messenger</a>
+          <button class="btn-secondary" data-app-id="lex-messenger">Details</button>
+        </div>
+      </article>
+
+      <article class="app-card down4-theme" data-category="meetup">
+        <div class="card-top">
+          <div class="app-logo"><img src="assets/down4-logo.png" alt="Down4" /></div>
+          <span class="status-badge">18+ Live</span>
+        </div>
+        <h2>Down4</h2>
+        <p>Spontaneous local meetups, live vibe boards, and instant 3-slot chats without endless swiping.</p>
+        <div class="feature-chips">
+          <span class="chip">Skip The Swipe</span>
+          <span class="chip">Vibe Board</span>
+          <span class="chip">3-Slot Chats</span>
+        </div>
+        <div class="card-actions">
+          <a class="btn-primary" href="https://onrender.com" target="_blank" rel="noopener noreferrer">Open Down4</a>
+          <button class="btn-secondary" data-app-id="down4">Details</button>
+        </div>
+      </article>
+
+    </section>
+  </main>
   <div class="modal-backdrop" id="app-modal">
     <div class="modal-card" id="modal-content"></div>
   </div>
@@ -53,6 +104,6 @@
     </div>
   </footer>
 
-  <script src="app.js?v=3"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>
