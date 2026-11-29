@@ -3,32 +3,54 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LexiTech Studio — Social Platforms Hub</title>
-  <meta name="description" content="Official hub for LexiTech Studio social platforms: LeX Social, LeX Messenger, and Down4." />
+  <title>LexiTech — Social Platforms Hub</title>
+  <meta name="description" content="Official social platforms hub for LexiTech: LeX Social, LeX Messenger, and Down4." />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="bg-glow bg-glow-1"></div>
-  <div class="bg-glow bg-glow-2"></div>
+  <div class="grid-bg"></div>
+  <div class="orb orb-magenta"></div>
+  <div class="orb orb-steel"></div>
+  <div class="orb orb-cyan"></div>
 
-  <header class="hub-header">
-    <div class="studio-badge">LEXITECH STUDIO</div>
-    <h1>Connected Social Experiences</h1>
-    <p class="subtitle">
-      Explore our ecosystem of real-time social networking, instant messaging, and spontaneous local meetups.
+  <nav class="top-nav">
+    <a href="#" class="nav-brand">
+      <img src="assets/lexitech-logo.png" alt="LexiTech" class="nav-logo" />
+      <span>LEXITECH</span>
+    </a>
+    <div class="nav-right">
+      <span class="live-pill"><span class="pulse-dot"></span>3 PLATFORMS</span>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-logo-wrap">
+      <img src="assets/lexitech-logo.png" alt="LexiTech Logo" class="hero-logo" />
+    </div>
+    <h1>Social Platforms Hub</h1>
+    <p class="hero-sub">
+      Real-time social networking, private messaging, and spontaneous local meetups—all in one ecosystem.
     </p>
+    <div class="filter-bar" id="filter-bar">
+      <button class="filter-btn active" data-filter="all">All Apps</button>
+      <button class="filter-btn" data-filter="lex">LeX Ecosystem</button>
+      <button class="filter-btn" data-filter="meetup">Meetups</button>
+    </div>
   </header>
-
-  <main class="hub-container">
-    <section class="platform-grid" id="platform-grid"></section>
+  <main class="hub-main">
+    <section class="showcase-grid" id="platform-grid"></section>
   </main>
 
+  <div class="modal-backdrop" id="app-modal">
+    <div class="modal-card" id="modal-content"></div>
+  </div>
+
   <footer class="hub-footer">
-    <p>&copy; 2026 LexiTech Studio. Founded by Heidi Seckman.</p>
+    <p>&copy; 2026 LexiTech</p>
     <div class="footer-links">
-      <a href="mailto:support@lexsocial.space">LeX Support</a>
+      <a href="mailto:support@lexsocial.space">support@lexsocial.space</a>
       <span>&bull;</span>
-      <a href="mailto:down4support@lexsocial.space">Down4 Support</a>
+      <a href="mailto:down4support@lexsocial.space">down4support@lexsocial.space</a>
     </div>
   </footer>
 
