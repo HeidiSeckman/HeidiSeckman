@@ -62,25 +62,21 @@ function renderHubCards(filter = "all") {
   grid.innerHTML = filtered.map((app) => {
     const isExternal = app.url.startsWith("http");
     const targetAttr = isExternal ? 'target="_blank" rel="noopener noreferrer"' : "";
-    const chipsHtml = app.chips.map((c) => `<span class="chip">${c}</span>`).join("");
+    const chipsHtml = app.chips.map((c) => '<span class="chip">' + c + '</span>').join("");
 
-    return `
-      <article class="app-card ${app.theme}">
-        <div class="card-top">
-          <div class="app-logo">
-            <img src="${app.logo}" alt="${app.name} Logo" />
-          </div>
-          <span class="status-badge">${app.status}</span>
-        </div>
-        <h2>${app.name}</h2>
-        <p>${app.description}</p>
-        <div class="feature-chips">${chipsHtml}</div>
-        <div class="card-actions">
-          <a class="btn-primary" href="${app.url}" ${targetAttr}>${app.buttonText}</a>
-          <button class="btn-secondary" data-app-id="${app.id}">Details</button>
-        </div>
-      </article>
-    `;
+    return '<article class="app-card ' + app.theme + '">' +
+      '<div class="card-top">' +
+        '<div class="app-logo"><img src="' + app.logo + '" alt="' + app.name + ' Logo" /></div>' +
+        '<span class="status-badge">' + app.status + '</span>' +
+      '</div>' +
+      '<h2>' + app.name + '</h2>' +
+      '<p>' + app.description + '</p>' +
+      '<div class="feature-chips">' + chipsHtml + '</div>' +
+      '<div class="card-actions">' +
+        '<a class="btn-primary" href="' + app.url + '" ' + targetAttr + '>' + app.buttonText + '</a>' +
+        '<button class="btn-secondary" data-app-id="' + app.id + '">Details</button>' +
+      '</div>' +
+    '</article>';
   }).join("");
 }
 
@@ -92,23 +88,19 @@ function openAppModal(appId) {
 
   const isExternal = app.url.startsWith("http");
   const targetAttr = isExternal ? 'target="_blank" rel="noopener noreferrer"' : "";
-  const listHtml = app.highlights.map((h) => `<li>${h}</li>`).join("");
+  const listHtml = app.highlights.map((h) => '<li>' + h + '</li>').join("");
 
-  content.innerHTML = `
-    <div class="modal-header">
-      <img src="${app.logo}" alt="${app.name}" />
-      <div>
-        <span class="status-badge">${app.status}</span>
-        <h2 style="margin-top:6px;">${app.name}</h2>
-      </div>
-    </div>
-    <p style="color:#9aa4b6;font-size:0.95rem;line-height:1.5;">${app.description}</p>
-    <ul class="modal-list">${listHtml}</ul>
-    <div class="card-actions">
-      <a class="btn-primary ${app.theme}" href="${app.url}" ${targetAttr}>${app.buttonText}</a>
-      <button class="btn-secondary" id="close-modal-btn">Close</button>
-    </div>
-  `;
+  content.innerHTML =
+    '<div class="modal-header">' +
+      '<img src="' + app.logo + '" alt="' + app.name + '" />' +
+      '<div><span class="status-badge">' + app.status + '</span><h2 style="margin-top:6px;">' + app.name + '</h2></div>' +
+    '</div>' +
+    '<p style="color:#9aa4b6;font-size:0.95rem;line-height:1.5;">' + app.description + '</p>' +
+    '<ul class="modal-list">' + listHtml + '</ul>' +
+    '<div class="card-actions">' +
+      '<a class="btn-primary ' + app.theme + '" href="' + app.url + '" ' + targetAttr + '>' + app.buttonText + '</a>' +
+      '<button class="btn-secondary" id="close-modal-btn">Close</button>' +
+    '</div>';
   modal.classList.add("open");
 }
 
