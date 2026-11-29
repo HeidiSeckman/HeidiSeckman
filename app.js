@@ -10,34 +10,34 @@ const hubPlatforms = [
     highlights: [
       "Custom user profiles, feeds, and social discovery",
       "Seamlessly paired with LeX Messenger",
-      "Hosted live on Render at lexsocial.space"
+      "Hosted live at lexsocial.space"
     ],
     theme: "lex-theme",
     buttonText: "Open LeX Social",
-    url: ["https://", "lexsocial", ".space"].join("")
+    url: ["https://", "lexsocial", ".space/"].join("")
   },
   {
     id: "lex-messenger",
     name: "LeX Messenger",
     category: "lex",
-    status: "Ecosystem",
+    status: "Live",
     logo: "assets/lex-messenger-logo.png",
     description: "Fast, private direct messaging built exclusively for the LeX Social ecosystem.",
     chips: ["Instant DMs", "LeX Sync", "Private"],
     highlights: [
       "Dedicated direct messaging companion for LeX Social",
       "Real-time message delivery and clean dark interface",
-      "Unified account experience across the LeX network"
+      "Hosted live at messenger.lexsocial.space"
     ],
     theme: "lex-theme",
     buttonText: "Launch Messenger",
-    url: ["https://", "lexsocial", ".space"].join("")
+    url: ["https://", "messenger.lexsocial", ".space/"].join("")
   },
   {
     id: "down4",
     name: "Down4",
     category: "meetup",
-    status: "18+ Only",
+    status: "18+ Live",
     logo: "assets/down4-logo.png",
     description: "Spontaneous local meetups, live vibe boards, and instant 3-slot chats without endless swiping.",
     chips: ["Skip The Swipe", "Vibe Board", "3-Slot Chats"],
@@ -48,7 +48,7 @@ const hubPlatforms = [
     ],
     theme: "down4-theme",
     buttonText: "Open Down4",
-    url: "#down4"
+    url: ["https://", "down4-app.onrender", ".com/"].join("")
   }
 ];
 function renderHubCards(filter = "all") {
