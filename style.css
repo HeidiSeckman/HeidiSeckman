@@ -1,0 +1,204 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #050508;
+  color: #f4f6fa;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+  position: relative;
+}
+
+.bg-glow {
+  position: fixed;
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  filter: blur(130px);
+  opacity: 0.22;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.bg-glow-1 {
+  top: -100px;
+  left: -80px;
+  background: #6e859c;
+}
+
+.bg-glow-2 {
+  bottom: -100px;
+  right: -80px;
+  background: #ff1e8a;
+}
+
+.hub-header {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 56px 20px 32px;
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.studio-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  color: #9cb0c4;
+  border: 1px solid rgba(156, 176, 196, 0.35);
+  background: rgba(156, 176, 196, 0.08);
+  padding: 6px 14px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+
+.hub-header h1 {
+  font-size: 2.3rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  color: #9aa3b2;
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+.hub-container {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 16px 20px 60px;
+}
+
+.platform-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 24px;
+}
+
+.platform-card {
+  background: #0b0c12;
+  border: 1px solid #1c202e;
+  border-radius: 20px;
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.platform-card:hover {
+  transform: translateY(-4px);
+}
+
+.platform-card.lex-theme:hover {
+  border-color: #7c93aa;
+}
+
+.platform-card.down4-theme:hover {
+  border-color: #ff1e8a;
+}
+
+.logo-frame {
+  width: 128px;
+  height: 128px;
+  border-radius: 24px;
+  overflow: hidden;
+  background: #000000;
+  border: 1px solid #1f2433;
+  margin-bottom: 20px;
+}
+
+.logo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.card-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.lex-theme .card-tag {
+  color: #8fa6bd;
+}
+
+.down4-theme .card-tag {
+  color: #4dd0e1;
+}
+
+.platform-card h2 {
+  font-size: 1.45rem;
+  margin-bottom: 10px;
+}
+
+.platform-card p {
+  color: #9aa3b2;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 24px;
+  flex: 1;
+}
+
+.launch-btn {
+  width: 100%;
+  padding: 13px 18px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.lex-theme .launch-btn {
+  background: linear-gradient(135deg, #647b91, #9bb0c4);
+  color: #050508;
+}
+
+.down4-theme .launch-btn {
+  background: linear-gradient(135deg, #ff1e8a, #d81b60);
+  color: #ffffff;
+}
+
+.launch-btn:hover {
+  opacity: 0.9;
+}
+
+.hub-footer {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 28px 20px;
+  border-top: 1px solid #151824;
+  color: #7c8596;
+  font-size: 0.85rem;
+}
+
+.footer-links {
+  margin-top: 8px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.footer-links a {
+  color: #9cb0c4;
+  text-decoration: none;
+}
