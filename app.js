@@ -10,11 +10,11 @@ const hubPlatforms = [
     highlights: [
       "Custom user profiles, feeds, and social discovery",
       "Seamlessly paired with LeX Messenger",
-      "Hosted live at lexsocial.space"
+      "Hosted live on Render"
     ],
     theme: "lex-theme",
     buttonText: "Open LeX Social",
-    url: ["https://", "lexsocial", ".space/"].join("")
+    url: "https://onrender.com"
   },
   {
     id: "lex-messenger",
@@ -31,7 +31,7 @@ const hubPlatforms = [
     ],
     theme: "lex-theme",
     buttonText: "Launch Messenger",
-    url: ["https://", "messenger.lexsocial", ".space/"].join("")
+    url: "https://lexsocial.space"
   },
   {
     id: "down4",
@@ -48,7 +48,7 @@ const hubPlatforms = [
     ],
     theme: "down4-theme",
     buttonText: "Open Down4",
-    url: ["https://", "down4-app.onrender", ".com/"].join("")
+    url: "https://onrender.com"
   }
 ];
 function renderHubCards(filter = "all") {
