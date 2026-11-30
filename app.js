@@ -48,7 +48,7 @@ const hubPlatforms = [
     ],
     theme: "down4-theme",
     buttonText: "Open Down4",
-    url: "https://onrender.com"
+    url: "down4-app.onrender.com"
   }
 ];
 function renderHubCards(filter = "all") {
