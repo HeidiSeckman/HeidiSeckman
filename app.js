@@ -14,7 +14,7 @@ const hubPlatforms = [
     ],
     theme: "lex-theme",
     buttonText: "Open LeX Social",
-    url: "https://lex-social.onrender.com"
+    url: "www.lexsocial.space"
   },
   {
     id: "lex-messenger",
@@ -31,7 +31,7 @@ const hubPlatforms = [
     ],
     theme: "lex-theme",
     buttonText: "Launch Messenger",
-    url: "https://messenger.lexsocial.space"
+    url: "messenger.lexsocial.space"
   },
   {
     id: "down4",
