@@ -31,7 +31,7 @@ const hubPlatforms = [
     ],
     theme: "lex-theme",
     buttonText: "Launch Messenger",
-    url: "messenger.lexsocial.space"
+    url: "https://messenger.lexsocial.space"
   },
   {
     id: "down4",
@@ -48,7 +48,7 @@ const hubPlatforms = [
     ],
     theme: "down4-theme",
     buttonText: "Open Down4",
-    url: "https://onrender.com"
+    url: "down4-app.onrender.com"
   }
 ];
 function renderHubCards(filter = "all") {
