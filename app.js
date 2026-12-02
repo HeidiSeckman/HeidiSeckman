@@ -48,10 +48,28 @@ const hubPlatforms = [
     ],
     theme: "down4-theme",
     buttonText: "Open Down4",
-    url: "https://down4-app.onrender.com"
+    url: "https://onrender.com"
+  },
+  {
+    id: "breadcrumb",
+    name: "Breadcrumb",
+    category: "safety",
+    status: "Confidential • 2027",
+    logo: "assets/breadcrumb-logo.png",
+    description: "Next-generation family and child safety technology engineered for everyday accessibility. Technical architecture kept strictly confidential ahead of release.",
+    chips: ["Confidential R&D", "Zero-Subscription", "2027 Launch"],
+    highlights: [
+      "Proprietary mobile safety system currently in closed development",
+      "Built to keep life-saving protection accessible with zero monthly fees",
+      "Full reveal scheduled following patent filing and controlled testing"
+    ],
+    theme: "breadcrumb-theme",
+    buttonText: "Coming 2027",
+    url: "#confidential"
   }
 ];
 function formatTargetUrl(rawUrl) {
+  if (rawUrl === "#confidential") return "#confidential";
   return rawUrl.startsWith("http") ? rawUrl : "https://" + rawUrl;
 }
 
@@ -65,7 +83,10 @@ function renderHubCards(filter = "all") {
 
   grid.innerHTML = filtered.map((app) => {
     const chipsHtml = app.chips.map((c) => '<span class="chip">' + c + '</span>').join("");
-    const targetHref = formatTargetUrl(app.url);
+    const isLocked = app.url === "#confidential";
+    const actionBtn = isLocked
+      ? '<button class="btn-primary" data-app-id="' + app.id + '">' + app.buttonText + '</button>'
+      : '<a class="btn-primary" href="' + formatTargetUrl(app.url) + '" target="_blank" rel="noopener noreferrer">' + app.buttonText + '</a>';
 
     return '<article class="app-card ' + app.theme + '">' +
       '<div class="card-top">' +
@@ -76,7 +97,7 @@ function renderHubCards(filter = "all") {
       '<p>' + app.description + '</p>' +
       '<div class="feature-chips">' + chipsHtml + '</div>' +
       '<div class="card-actions">' +
-        '<a class="btn-primary" href="' + targetHref + '" target="_blank" rel="noopener noreferrer">' + app.buttonText + '</a>' +
+        actionBtn +
         '<button class="btn-secondary" data-app-id="' + app.id + '">Details</button>' +
       '</div>' +
     '</article>';
@@ -90,7 +111,10 @@ function openAppModal(appId) {
   if (!app || !modal || !content) return;
 
   const listHtml = app.highlights.map((h) => '<li>' + h + '</li>').join("");
-  const targetHref = formatTargetUrl(app.url);
+  const isLocked = app.url === "#confidential";
+  const modalAction = isLocked
+    ? '<button class="btn-primary ' + app.theme + '" id="close-modal-primary">' + app.buttonText + '</button>'
+    : '<a class="btn-primary ' + app.theme + '" href="' + formatTargetUrl(app.url) + '" target="_blank" rel="noopener noreferrer">' + app.buttonText + '</a>';
 
   content.innerHTML =
     '<div class="modal-header">' +
@@ -100,7 +124,7 @@ function openAppModal(appId) {
     '<p style="color:#9aa4b6;font-size:0.95rem;line-height:1.5;">' + app.description + '</p>' +
     '<ul class="modal-list">' + listHtml + '</ul>' +
     '<div class="card-actions">' +
-      '<a class="btn-primary ' + app.theme + '" href="' + targetHref + '" target="_blank" rel="noopener noreferrer">' + app.buttonText + '</a>' +
+      modalAction +
       '<button class="btn-secondary" id="close-modal-btn">Close</button>' +
     '</div>';
   modal.classList.add("open");
@@ -123,7 +147,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   document.getElementById("app-modal")?.addEventListener("click", (e) => {
-    if (e.target.id === "app-modal" || e.target.id === "close-modal-btn") {
+    if (e.target.id === "app-modal" || e.target.id === "close-modal-btn" || e.target.id === "close-modal-primary") {
       e.currentTarget.classList.remove("open");
     }
   });
