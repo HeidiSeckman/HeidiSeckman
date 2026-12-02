@@ -31,7 +31,7 @@ const hubPlatforms = [
     ],
     theme: "lex-theme",
     buttonText: "Launch Messenger",
-    url: "https://messenger.lexsocial.space"
+    url: "messenger.lexsocial.space"
   },
   {
     id: "down4",
@@ -48,9 +48,13 @@ const hubPlatforms = [
     ],
     theme: "down4-theme",
     buttonText: "Open Down4",
-    url: "down4-app.onrender.com"
+    url: "https://down4-app.onrender.com"
   }
 ];
+function formatTargetUrl(rawUrl) {
+  return rawUrl.startsWith("http") ? rawUrl : "https://" + rawUrl;
+}
+
 function renderHubCards(filter = "all") {
   const grid = document.getElementById("platform-grid");
   if (!grid) return;
@@ -61,6 +65,7 @@ function renderHubCards(filter = "all") {
 
   grid.innerHTML = filtered.map((app) => {
     const chipsHtml = app.chips.map((c) => '<span class="chip">' + c + '</span>').join("");
+    const targetHref = formatTargetUrl(app.url);
 
     return '<article class="app-card ' + app.theme + '">' +
       '<div class="card-top">' +
@@ -71,7 +76,7 @@ function renderHubCards(filter = "all") {
       '<p>' + app.description + '</p>' +
       '<div class="feature-chips">' + chipsHtml + '</div>' +
       '<div class="card-actions">' +
-        '<a class="btn-primary" href="' + app.url + '" target="_blank" rel="noopener noreferrer">' + app.buttonText + '</a>' +
+        '<a class="btn-primary" href="' + targetHref + '" target="_blank" rel="noopener noreferrer">' + app.buttonText + '</a>' +
         '<button class="btn-secondary" data-app-id="' + app.id + '">Details</button>' +
       '</div>' +
     '</article>';
@@ -85,6 +90,7 @@ function openAppModal(appId) {
   if (!app || !modal || !content) return;
 
   const listHtml = app.highlights.map((h) => '<li>' + h + '</li>').join("");
+  const targetHref = formatTargetUrl(app.url);
 
   content.innerHTML =
     '<div class="modal-header">' +
@@ -94,7 +100,7 @@ function openAppModal(appId) {
     '<p style="color:#9aa4b6;font-size:0.95rem;line-height:1.5;">' + app.description + '</p>' +
     '<ul class="modal-list">' + listHtml + '</ul>' +
     '<div class="card-actions">' +
-      '<a class="btn-primary ' + app.theme + '" href="' + app.url + '" target="_blank" rel="noopener noreferrer">' + app.buttonText + '</a>' +
+      '<a class="btn-primary ' + app.theme + '" href="' + targetHref + '" target="_blank" rel="noopener noreferrer">' + app.buttonText + '</a>' +
       '<button class="btn-secondary" id="close-modal-btn">Close</button>' +
     '</div>';
   modal.classList.add("open");
