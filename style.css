@@ -3,7 +3,6 @@
   margin: 0;
   padding: 0;
 }
-
 body {
   background: #030306;
   color: #f5f7fb;
@@ -14,7 +13,6 @@ body {
   overflow-x: hidden;
   position: relative;
 }
-
 .grid-bg {
   position: fixed;
   inset: 0;
@@ -27,7 +25,6 @@ body {
   pointer-events: none;
   z-index: 0;
 }
-
 .orb {
   position: fixed;
   border-radius: 50%;
@@ -36,7 +33,6 @@ body {
   pointer-events: none;
   z-index: 0;
 }
-
 .orb-magenta {
   width: 420px;
   height: 420px;
@@ -45,7 +41,6 @@ body {
   transform: translateX(-50%);
   background: #a3e635;
 }
-
 .orb-steel {
   width: 340px;
   height: 340px;
@@ -53,7 +48,6 @@ body {
   left: -90px;
   background: #6c849c;
 }
-
 .orb-cyan {
   width: 340px;
   height: 340px;
@@ -61,7 +55,6 @@ body {
   right: -90px;
   background: #4dd0e1;
 }
-
 .top-nav {
   position: sticky;
   top: 0;
@@ -75,7 +68,6 @@ body {
   -webkit-backdrop-filter: blur(16px);
   border-bottom: 1px solid rgba(255, 255, 255, 0.07);
 }
-
 .nav-brand {
   display: flex;
   align-items: center;
@@ -86,14 +78,12 @@ body {
   letter-spacing: 2px;
   font-size: 0.9rem;
 }
-
 .nav-logo {
   width: 30px;
   height: 30px;
   border-radius: 8px;
   object-fit: cover;
 }
-
 .live-pill {
   display: inline-flex;
   align-items: center;
@@ -107,7 +97,6 @@ body {
   padding: 6px 14px;
   border-radius: 999px;
 }
-
 .pulse-dot {
   width: 7px;
   height: 7px;
@@ -115,7 +104,6 @@ body {
   background: #a3e635;
   box-shadow: 0 0 10px #a3e635;
 }
-
 .hero {
   position: relative;
   z-index: 1;
@@ -124,7 +112,6 @@ body {
   max-width: 760px;
   margin: 0 auto;
 }
-
 .hero-logo-wrap {
   width: 144px;
   height: 144px;
@@ -135,14 +122,12 @@ body {
   border: 1px solid rgba(163, 230, 53, 0.55);
   box-shadow: 0 0 45px rgba(163, 230, 53, 0.30);
 }
-
 .hero-logo {
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
 }
-
 .hero h1 {
   font-size: 2.5rem;
   font-weight: 800;
@@ -152,7 +137,6 @@ body {
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
-
 .hero-sub {
   color: #9aa4b6;
   font-size: 1.05rem;
@@ -169,7 +153,6 @@ body {
   padding: 6px;
   border-radius: 999px;
 }
-
 .filter-btn {
   background: transparent;
   border: none;
@@ -181,10 +164,8 @@ body {
   cursor: pointer;
   transition: all 0.2s ease;
 }
-
 .filter-btn:hover { color: #ffffff; }
 .filter-btn.active { background: #ffffff; color: #050508; }
-
 .hub-main {
   position: relative;
   z-index: 1;
@@ -194,13 +175,11 @@ body {
   margin: 0 auto;
   padding: 16px 20px 64px;
 }
-
 .showcase-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
   gap: 26px;
 }
-
 .app-card {
   position: relative;
   background: linear-gradient(180deg, rgba(16, 18, 28, 0.92) 0%, rgba(9, 10, 16, 0.96) 100%);
@@ -212,19 +191,17 @@ body {
   overflow: hidden;
   transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
-
 .app-card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 3px; }
 .app-card.lex-theme::before { background: linear-gradient(90deg, #5d748a, #b4c6d8); }
 .app-card.down4-theme::before { background: linear-gradient(90deg, #ff1e8a, #4dd0e1); }
 .app-card.breadcrumb-theme::before { background: linear-gradient(90deg, #a3e635, #38bdf8); }
 .app-card.penny-theme::before { background: linear-gradient(90deg, #a3e635, #4ade80); }
-
+.app-card.penny-theme { border-color: rgba(163, 230, 53, 0.55); box-shadow: 0 0 24px rgba(163, 230, 53, 0.12); }
 .app-card:hover { transform: translateY(-6px); }
 .app-card.lex-theme:hover { border-color: rgba(160, 182, 204, 0.55); box-shadow: 0 18px 40px rgba(108, 132, 156, 0.16); }
 .app-card.down4-theme:hover { border-color: rgba(255, 30, 138, 0.55); box-shadow: 0 18px 40px rgba(255, 30, 138, 0.18); }
 .app-card.breadcrumb-theme:hover { border-color: rgba(163, 230, 53, 0.55); box-shadow: 0 18px 40px rgba(163, 230, 53, 0.16); }
-.app-card.penny-theme:hover { border-color: rgba(163, 230, 53, 0.55); box-shadow: 0 18px 40px rgba(163, 230, 53, 0.18); }
-
+.app-card.penny-theme:hover { border-color: rgba(163, 230, 53, 0.85); box-shadow: 0 18px 40px rgba(163, 230, 53, 0.22); }
 .card-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
 .app-logo { width: 84px; height: 84px; border-radius: 20px; overflow: hidden; background: #000000; border: 1px solid rgba(255, 255, 255, 0.12); }
 .app-logo img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -238,9 +215,10 @@ body {
 .lex-theme .btn-primary { background: linear-gradient(135deg, #6c849c, #a7bcd0); color: #050508; }
 .down4-theme .btn-primary { background: linear-gradient(135deg, #ff1e8a, #d81b60); color: #ffffff; }
 .breadcrumb-theme .btn-primary { background: rgba(163, 230, 53, 0.14); color: #a3e635; border: 1px solid rgba(163, 230, 53, 0.4); cursor: default; }
-.app-card.penny-theme { border-color: rgba(163, 230, 53, 0.45); }
-.penny-theme .btn-primary { background: linear-gradient(135deg, #facc15, #eab308); color: #050506; }.btn-primary:hover, .btn-secondary:hover { opacity: 0.88; }
-
+.penny-theme .btn-primary,
+.btn-primary.penny-theme { background: linear-gradient(135deg, #facc15, #eab308); color: #050506; }
+.btn-secondary { background: rgba(255, 255, 255, 0.07); color: #e2e8f0; border: 1px solid rgba(255, 255, 255, 0.12); }
+.btn-primary:hover, .btn-secondary:hover { opacity: 0.88; }
 .modal-backdrop { position: fixed; inset: 0; background: rgba(2, 3, 6, 0.82); backdrop-filter: blur(10px); display: none; align-items: center; justify-content: center; padding: 20px; z-index: 50; }
 .modal-backdrop.open { display: flex; }
 .modal-card { background: #0d0f17; border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 24px; max-width: 460px; width: 100%; padding: 28px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65); }
@@ -249,7 +227,6 @@ body {
 .modal-list { list-style: none; margin: 16px 0 24px; display: grid; gap: 10px; }
 .modal-list li { font-size: 0.9rem; color: #cbd5e1; padding-left: 18px; position: relative; }
 .modal-list li::before { content: "•"; position: absolute; left: 0; color: #a3e635; font-weight: 900; }
-
 .hub-footer { position: relative; z-index: 1; text-align: center; padding: 28px 20px; border-top: 1px solid rgba(255, 255, 255, 0.07); color: #7c8596; font-size: 0.85rem; }
 .footer-links { margin-top: 8px; display: flex; justify-content: center; gap: 10px; }
 .footer-links a { color: #9cb0c4; text-decoration: none; }
