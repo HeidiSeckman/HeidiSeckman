@@ -51,6 +51,23 @@ const hubPlatforms = [
     url: "https://onrender.com"
   },
   {
+    id: "pennynibblers",
+    name: "PennyNibblers",
+    category: "budget",
+    status: "Live • 100% Free",
+    logo: "https://onrender.com",
+    description: "Real-time local shelf prices, direct item links, and budget-locked family meal plans across 8 major stores.",
+    chips: ["Live Prices", "Budget-Locked", "Meal Plans"],
+    highlights: [
+      "Live local shelf pricing and direct product links across major grocery chains",
+      "Strict budget lock with optional 7% register tax cushion for cash shoppers",
+      "Fresh rotating family dinner plans tailored to household size and diet"
+    ],
+    theme: "lex-theme",
+    buttonText: "Open PennyNibblers",
+    url: "https://onrender.com"
+  },
+  {
     id: "breadcrumb",
     name: "Breadcrumb",
     category: "safety",
@@ -127,6 +144,7 @@ function openAppModal(appId) {
       modalAction +
       '<button class="btn-secondary" id="close-modal-btn">Close</button>' +
     '</div>';
+
   modal.classList.add("open");
 }
 
