@@ -55,7 +55,7 @@ const hubPlatforms = [
     name: "PennyNibblers",
     category: "budget",
     status: "Live • 100% Free",
-    logo: "https://onrender.com",
+    logo: "assets/pennynibblers-logo.png",
     description: "Real-time local shelf prices, direct item links, and budget-locked family meal plans across 8 major stores.",
     chips: ["Live Prices", "Budget-Locked", "Meal Plans"],
     highlights: [
