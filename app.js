@@ -48,7 +48,7 @@ const hubPlatforms = [
     ],
     theme: "down4-theme",
     buttonText: "Open Down4",
-    url: "https://onrender.com"
+    url: "https://down4-app.onrender.com"
   },
   {
     id: "pennynibblers",
@@ -65,7 +65,7 @@ const hubPlatforms = [
     ],
     theme: "lex-theme",
     buttonText: "Open PennyNibblers",
-    url: "https://onrender.com"
+    url: "https://pennynibblers.onrender.com"
   },
   {
     id: "breadcrumb",
