@@ -63,7 +63,7 @@ const hubPlatforms = [
       "Strict budget lock with optional 7% register tax cushion for cash shoppers",
       "Fresh rotating family dinner plans tailored to household size and diet"
     ],
-    theme: "lex-theme",
+    theme: "penny-theme",
     buttonText: "Open PennyNibblers",
     url: "https://pennynibblers.onrender.com"
   },
