@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heidi Seckman | Game UI, Live-Service &amp; C++ Systems Engineer</title>
+  <link rel="icon" type="image/png" href="logo-heidi.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <img src="logo-heidi.png" alt="Heidi Seckman Emblem" class="brand-logo" />
+        <span>HEIDI SECKMAN // DEV</span>
+      </div>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#specs">Technical Specs</a>
+        <a href="#about">About</a>
+        <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="badge">Portsmouth, OH • Open to 100% Remote (US)</div>
+      <h1>Game UI, Live-Service Systems &amp; <span>C++ Gameplay Engineer</span></h1>
+      <p>
+        Building low-latency in-game interfaces in Lua &amp; XML, deterministic C++ combat simulators,
+        and native iOS/Android game companion apps powered by live game APIs.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">Explore Game Builds</a>
+        <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-secondary">View GitHub Profile</a>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="section-header">
+        <h2>Featured Game Engineering Projects</h2>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all">All Game Projects</button>
+          <button class="filter-btn" data-filter="ui-companion">Game UI &amp; Companion Apps</button>
+          <button class="filter-btn" data-filter="cpp-systems">C++ &amp; Gameplay Systems</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: RaidReady -->
+        <article class="card" data-category="ui-companion">
+          <div class="card-media">
+            <img src="logo-raidready.png" alt="RaidReady Emblem" />
+          </div>
+          <div class="card-body">
+            <div class="status-tag">In Development • Target: Spring 2027</div>
+            <h3>RaidReady — Mythic+ Cooldown HUD</h3>
+            <p class="spec-line"><strong>Problem:</strong> High-key dungeon groups need sub-second visibility into party interrupts, defensives, and battle-rez timers without frame drops.</p>
+            <p class="spec-line"><strong>Solution:</strong> Event-driven Lua/XML HUD using <code>COMBAT_LOG_EVENT_UNFILTERED</code> and table recycling.</p>
+            <p class="spec-line"><strong>Target Metric:</strong> &lt;1.2 MB memory footprint under heavy combat load.</p>
+            <div class="tags">
+              <span class="tag">Lua</span>
+              <span class="tag">XML</span>
+              <span class="tag">WoW Addon API</span>
+              <span class="tag">Memory Profiling</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com" target="_blank" rel="noopener">GitHub Repo →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Azeroth Pulse & VaultSync -->
+        <article class="card" data-category="ui-companion">
+          <div class="card-media">
+            <img src="logo-azeroth-pulse.png" alt="Azeroth Pulse Emblem" />
+          </div>
+          <div class="card-body">
+            <div class="status-tag">Roadmap Build • Target: 2028</div>
+            <h3>Azeroth Pulse &amp; VaultSync</h3>
+            <p class="spec-line"><strong>Problem:</strong> Players miss time-sensitive WoW Token/Auction House thresholds and lose track of weekly Great Vault progress across alts.</p>
+            <p class="spec-line"><strong>Solution:</strong> Native iOS &amp; Android companion integrating Battle.net OAuth 2.0, local SQLite/CoreData caching, and Lua SavedVariables sync.</p>
+            <p class="spec-line"><strong>Target Metric:</strong> Offline-first state sync with background threshold alerts.</p>
+            <div class="tags">
+              <span class="tag">Swift (iOS)</span>
+              <span class="tag">Kotlin (Android)</span>
+              <span class="tag">Battle.net API</span>
+              <span class="tag">OAuth 2.0</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com" target="_blank" rel="noopener">GitHub Repo →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: Spellweave Engine -->
+        <article class="card" data-category="cpp-systems">
+          <div class="card-media">
+            <img src="logo-spellweave.png" alt="Spellweave Engine Emblem" />
+          </div>
+          <div class="card-body">
+            <div class="status-tag">Roadmap Build • Target: 2028</div>
+            <h3>Spellweave Engine — Combat Simulator</h3>
+            <p class="spec-line"><strong>Problem:</strong> MMO combat rotations require deterministic tick evaluation for haste scaling, spell queuing, and tank threat tables.</p>
+            <p class="spec-line"><strong>Solution:</strong> Standalone C++ simulation loop with custom priority-queue spell scheduling, hash-map aura lookups, and real-time frame telemetry.</p>
+            <p class="spec-line"><strong>Target Metric:</strong> Deterministic sub-millisecond simulation ticks with live debug overlay.</p>
+            <div class="tags">
+              <span class="tag">C++</span>
+              <span class="tag">SDL2</span>
+              <span class="tag">Data Structures</span>
+              <span class="tag">Game Loop Architecture</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com" target="_blank" rel="noopener">GitHub Repo →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="specs">
+      <div class="section-header">
+        <h2>Inspect Character // Technical Specs</h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-box">
+          <h3>Primary Attributes</h3>
+          <ul>
+            <li>C++ (Systems &amp; Game Loops)</li>
+            <li>Lua &amp; XML (In-Game HUD / UI)</li>
+            <li>Swift (Native iOS Companion)</li>
+            <li>Kotlin (Native Android Companion)</li>
+          </ul>
+        </div>
+        <div class="stat-box">
+          <h3>Secondary Stats</h3>
+          <ul>
+            <li>Battle.net Game Data &amp; Profile APIs</li>
+            <li>OAuth 2.0 &amp; RESTful Services</li>
+            <li>Data Structures &amp; Algorithms</li>
+            <li>Memory &amp; Frame-Time Profiling</li>
+          </ul>
+        </div>
+        <div class="stat-box">
+          <h3>Tools &amp; Engines</h3>
+          <ul>
+            <li>Git &amp; GitHub Workflows</li>
+            <li>SDL2 / Unreal Engine / Unity (C#)</li>
+            <li>CoreData / SQLite Persistence</li>
+            <li>CurseForge &amp; Wago.io Live-Ops</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="section-header">
+        <h2>About Me</h2>
+      </div>
+      <p class="about-text">
+        Playing massive online worlds like <em>World of Warcraft</em> sparked my passion for how responsive interfaces,
+        deterministic combat math, and live companion ecosystems keep millions of players connected. Starting January 2027,
+        I am pursuing an accelerated dual B.S. in <strong>Computer Science &amp; Mobile Development</strong> at Full Sail University
+        (graduating late 2028) while building open-source game UI tools, C++ combat simulations, and native mobile companion apps
+        remotely from Portsmouth, Ohio.
+      </p>
+    </section>
+
+    <footer>
+      <p>Heidi Seckman • Portsmouth, OH • 100% Remote U.S. Game Engineering Portfolio</p>
+      <p class="disclaimer">World of Warcraft and Battle.net are trademarks of Blizzard Entertainment, Inc. Independent, non-commercial developer portfolio.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
