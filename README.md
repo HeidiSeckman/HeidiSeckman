@@ -5,7 +5,7 @@ Building low-latency game interfaces, cross-platform companion apps, and determi
 
 - **Portfolio:** [heidiseckman.github.io](https://heidiseckman.github.io)
 - **Location:** Portsmouth, OH (100% Remote U.S.)
-- **Education:** Dual B.S. in Computer Science & Mobile Development — Full Sail University (Starting Jan 2027)
+- **Education:** B.S. in Computer Science & Mobile Development — Full Sail University (Starting Jan 2027)
 
 ---
 
