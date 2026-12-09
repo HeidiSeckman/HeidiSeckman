@@ -11,7 +11,7 @@ Building low-latency game interfaces, cross-platform companion apps, and determi
 
 ### Flagship Game Engineering Projects
 
-#### 1. RaidReady (World of Warcraft Mythic+ HUD)
+#### 1. KeystonePulse (World of Warcraft Mythic+ HUD)
 - **Stack:** Lua, XML, WoW Addon API
 - **Focus:** Real-time party cooldown and interrupt tracker with a sub-1.2 MB memory footprint.
 
