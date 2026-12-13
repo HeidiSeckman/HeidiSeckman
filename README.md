@@ -1,47 +1,36 @@
-# Heidi Seckman
-**Game UI/HUD Engineer • Live-Service & Companion Apps • C++ Gameplay Systems**
+## Heidi Seckman
 
-Building low-latency game interfaces, cross-platform companion apps, and deterministic combat simulations.
+**Gameplay, UI & Systems Engineer • Minecraft Modding (Java & Bedrock) • Live-Service Game Systems**
 
-- **Portfolio:** [heidiseckman.github.io](https://heidiseckman.github.io)
-- **Location:** Portsmouth, OH (100% Remote U.S.)
-- **Education:** B.S. in Computer Science & Mobile Development — Full Sail University (Starting Jan 2027)
+Building frame-accurate gameplay mechanics, custom entity AI, cross-platform companion apps, and low-latency game interfaces.
+
+* **Portfolio:** (https://github.com/HeidiSeckman/HeidiSeckman.github.io.git)
+* **Location:** Portsmouth, OH (Open to Remote U.S. Roles)
+* **Education:** A.S. in Computer Science & B.S. in Mobile Development
 
 ---
 
 ### Flagship Game Engineering Projects
 
-#### 1. KeystonePulse (World of Warcraft Mythic+ HUD)
-- **Stack:** Lua, XML, WoW Addon API
-- **Focus:** Real-time party cooldown and interrupt tracker with a sub-1.2 MB memory footprint.
+**1. RUN — Cross-Platform Psychological Horror Mod (Minecraft Java & Bedrock)**
+* **Stack:** Java 21, Fabric API, Mixins, Bedrock Script API (`@minecraft/server`), JSON Behavior Packs
+* **Focus:** Sub-tick raycast stalker AI, custom Paranoia Eyes HUD, and cross-edition gameplay parity.
 
-#### 2. Azeroth Pulse & VaultSync (Cross-Platform Companion App)
-- **Stack:** Swift (iOS), Kotlin (Android), Battle.net API, OAuth 2.0, CoreData / SQLite
-- **Focus:** Native mobile companion app with Lua `SavedVariables` sync for vault and lockout tracking.
+**2. Haddonfield Horror — Halloween World & Entity Overhaul (Minecraft 1.21.1)**
+* **Stack:** Java 21, Fabric API, Custom Entity AI & Models, Procedural Town Generation, Note-Block Audio Engine
+* **Focus:** Procedural suburban neighborhoods and rural outskirts, custom slasher AI with 5/4 chase music, and interactive trick-or-treating.
 
-#### 3. Spellweave Engine (Deterministic MMO Combat Simulator)
-- **Stack:** C++, SDL2, Custom Frame-Time Profiler
-- **Focus:** Standalone GCD, haste, and threat simulation engine with live millisecond frame profiling.
+**3. Christmas Wonderland — Multi-Game Holiday Series**
+* **Stack:** Java 21 (Fabric API), C# (SMAPI, tModLoader, BepInEx)
+* **Focus:** Cross-engine seasonal world overhauls, custom mobs, and atmospheric rendering across Minecraft, Stardew Valley, Terraria, and Lethal Company.
+
+**4. KeystonePulse & Azeroth Pulse (Live-Service HUDs & Companion Apps)**
+* **Stack:** Lua, XML, WoW Addon API, Swift (iOS), Kotlin (Android), C++, SDL2
+* **Focus:** Event-driven combat HUDs, deterministic frame-time simulation, and native mobile companion tools.
 
 ---
 
 ### Core Tech Stack
-- **Languages:** C++, Lua, Swift, Kotlin, XML, JavaScript, HTML5, CSS3
-- **Engines & Frameworks:** SDL2, WoW Addon API, Battle.net Developer API, CoreData, SQLite
-- **Focus Areas:** HUD/UI Architecture, Client-Server Telemetry, Memory Optimization, Frame Profiling
-
-
-<!--
-**HeidiSeckman/HeidiSeckman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **Languages:** Java, C#, C++, Lua, JavaScript / TypeScript, Swift, Kotlin, HTML5 / CSS3
+* **Engines & Frameworks:** Minecraft (Fabric API & Bedrock Script API), Unity, SMAPI, tModLoader, BepInEx, SDL2, WoW Addon API
+* **Focus Areas:** Gameplay Systems, Entity AI, Procedural World Generation, UI/HUD Architecture, Cross-Platform Parity
